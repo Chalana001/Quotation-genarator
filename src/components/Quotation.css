@@ -1,0 +1,252 @@
+.q-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.q-company-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.q-logo-container {
+  height: 60px;
+  display: flex;
+  align-items: center;
+}
+
+.q-logo {
+  max-height: 100%;
+  max-width: 200px;
+  object-fit: contain;
+}
+
+.q-logo-placeholder {
+  width: 200px;
+  height: 60px;
+  border: 1px dashed var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.q-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.9rem;
+}
+
+.q-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.q-title-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: right;
+}
+
+.q-title-section h1 {
+  font-size: 2rem;
+  color: var(--header-text);
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+}
+
+.q-date {
+  color: var(--primary-color);
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.q-section {
+  margin-bottom: 8px;
+}
+
+.q-section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary-color);
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--accent-light);
+  padding-bottom: 2px;
+}
+
+.q-package {
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  margin-bottom: 6px;
+  overflow: hidden;
+}
+
+.q-package-title {
+  background-color: var(--section-header-bg);
+  padding: 4px 8px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.q-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.q-table th, .q-table td {
+  padding: 3px 6px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.8rem;
+}
+
+.q-table th {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: bold;
+}
+
+.q-table th:nth-child(2),
+.q-table th:nth-child(3),
+.q-table th:nth-child(4),
+.q-table td:nth-child(2),
+.q-table td:nth-child(3),
+.q-table td:nth-child(4) {
+  text-align: center;
+}
+
+.q-package-total {
+  background-color: var(--accent-light);
+  padding: 4px 10px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  font-weight: bold;
+}
+
+.q-total-amount {
+  color: var(--primary-color);
+  font-size: 1.05rem;
+}
+
+.q-software-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+}
+
+.q-software-options {
+  padding: 6px;
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.q-software-option h4 {
+  font-size: 0.85rem;
+  margin-bottom: 2px;
+}
+
+.q-software-price {
+  font-size: 0.8rem;
+}
+
+.q-strikethrough {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.q-current-price {
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.q-software-subtext {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 1px;
+}
+
+.q-software-features {
+  padding: 6px;
+}
+
+.q-software-features h4 {
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.q-feature-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.q-feature-list li {
+  display: flex;
+  gap: 6px;
+  font-size: 0.8rem;
+}
+
+.q-bullet {
+  color: var(--primary-color);
+}
+
+.q-bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.q-box {
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  padding: 6px;
+  background-color: var(--section-header-bg);
+  height: 100%;
+}
+
+.q-footer {
+  text-align: center;
+  margin-top: auto;
+  padding-top: 6px;
+  color: var(--primary-color);
+}
+
+.q-footer h3 {
+  font-size: 0.9rem;
+  margin-bottom: 2px;
+}
+
+.q-footer p {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+[data-theme="dark"] .q-table th {
+  color: #888;
+}
+
+[data-theme="dark"] .q-package-title {
+  background-color: #1a1a1a;
+}
